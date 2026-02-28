@@ -1,0 +1,26 @@
+.persona-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.persona-selector label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.persona-selector select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  background: #fff;
+  cursor: pointer;
+}
+
+.persona-desc {
+  font-size: 0.85rem;
+  color: #666;
+  font-style: italic;
+}

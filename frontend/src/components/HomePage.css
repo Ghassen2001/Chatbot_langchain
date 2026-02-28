@@ -1,0 +1,164 @@
+.home-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 16px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+}
+
+/* ---- Hero ---- */
+.hero {
+  text-align: center;
+}
+
+.hero-icon {
+  font-size: 3.2rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 6px;
+}
+
+.hero-subtitle {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ---- Sections ---- */
+.intro {
+  text-align: center;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #333;
+  max-width: 600px;
+}
+
+.personas-overview,
+.how-it-works,
+.tech-stack {
+  width: 100%;
+}
+
+.personas-overview h2,
+.how-it-works h2,
+.tech-stack h2 {
+  font-size: 1.2rem;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+/* ---- Persona cards ---- */
+.persona-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+}
+
+.persona-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px 16px;
+  text-align: center;
+  transition: box-shadow 0.2s;
+}
+
+.persona-card:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.card-icon {
+  font-size: 1.8rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.persona-card h3 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.persona-card p {
+  font-size: 0.88rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* ---- How it works ---- */
+.how-it-works ol {
+  list-style: none;
+  counter-reset: steps;
+  padding: 0;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.how-it-works li {
+  counter-increment: steps;
+  padding: 10px 0 10px 40px;
+  position: relative;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+.how-it-works li::before {
+  content: counter(steps);
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #0078d4;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---- Tech badges ---- */
+.tech-badges {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #e8f0fe;
+  color: #0078d4;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* ---- Start button ---- */
+.btn-start {
+  padding: 14px 36px;
+  border: none;
+  border-radius: 10px;
+  background: #0078d4;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn-start:hover {
+  background: #005fa3;
+  transform: translateY(-1px);
+}
+
+.btn-start:active {
+  transform: translateY(0);
+}
